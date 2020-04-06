@@ -31,6 +31,7 @@ company {
     name: String
     desc: String
     industry: String
+    sector: String
 }
 mutations:{
     login(
