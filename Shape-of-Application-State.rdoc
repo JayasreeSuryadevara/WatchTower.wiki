@@ -7,7 +7,6 @@ me {
 watchListItem {
     _id: ID
     stock: Stock
-    addDate: Date
     addPrice: Number
     noOfShares: INT
 }
@@ -15,9 +14,9 @@ stock {
     _id: ID
     ticker: String
     currentPrice: Number
-    company: Company
     dividend: Number
     yield: Number
+    company: Company
     historicalData: HistoricalData
 }
 historicalData {
